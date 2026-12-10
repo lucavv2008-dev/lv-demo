@@ -1,0 +1,581 @@
+
+
+/* V1S10N - STAGE 3 CSS FOR TYPE */
+
+/* BASE FONT STYLES */
+
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: white;
+    background-color: black;
+}
+
+/* PARAGRAPH STYLING */
+
+p {
+    color: #f2f2f2;
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 68ch;
+    margin-bottom: 20px;
+}
+
+/* HEADING STYLES */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: 1px;
+    color: #f5d000;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+h5 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+h6 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* LINKS */
+
+a {
+    color: #ffdf00;
+    font-family: "Inter", Arial, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    list-style: none;
+}
+
+nav a {
+    display: inline-block;
+    border: 2px solid #f5d000;
+    padding: 10px 25px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #f5d000;
+    color: black;
+}
+
+/* HEADER AND LOGO */
+
+.site-header,
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.site-name {
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+/* MAIN CONTENT */
+
+.page-content,
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.intro-section,
+.features-intro,
+.callout-section,
+.features-list {
+    margin: 40px auto;
+    text-align: center;
+}
+
+.intro-section p,
+.features-intro p,
+.callout-section p {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin: 30px 0;
+}
+
+/* INDEX ZIGZAG LAYOUT */
+
+.index-page .product-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.index-page .product-card {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    text-align: left;
+}
+
+.index-page .product-card img {
+    width: 40%;
+    max-width: 300px;
+    height: 250px;
+    object-fit: contain;
+}
+
+/* SECOND PRODUCT REVERSES */
+
+.index-page .product-card:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+/* PRODUCT TEXT */
+
+.index-page .product-card h3,
+.index-page .product-card p {
+    flex: 1;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .index-page .product-card,
+    .index-page .product-card:nth-child(even) {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .index-page .product-card img {
+        width: 80%;
+    }
+}
+
+/* PRODUCT LINKS */
+
+.text-link {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* SHOP BUTTON */
+
+.button-link {
+    display: inline-block;
+    background-color: #ffdf00;
+    color: black;
+    padding: 12px 22px;
+    font-weight: 700;
+}
+
+.button-link:hover {
+    background-color: white;
+    color: black;
+}
+
+/* FEATURES PAGE - CSS GRID LAYOUT */
+
+.features-page .features-heading {
+    text-align: center;
+    margin: 30px auto;
+}
+
+/* GRID FOR IMAGE AND PARAGRAPH */
+
+.features-page .features-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.features-page .features-intro img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: auto;
+}
+
+.features-page .features-intro p {
+    text-align: center;
+    margin: auto;
+}
+
+/* GRID FOR CORE FEATURES */
+
+.features-page .features-list {
+    text-align: center;
+    margin: 40px auto;
+}
+
+.features-page .features-list ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    list-style-position: inside;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0;
+}
+
+.features-page .features-list li {
+    text-align: center;
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 16px;
+    color: #f2f2f2;
+}
+
+/* MOBILE GRID */
+
+@media (max-width: 700px) {
+    .features-page .features-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .features-page .features-list ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CENTRE EVERYTHING ON FEATURES PAGE */
+
+.features-page .features-intro img {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+body.features-page main h1,
+body.features-page main h2,
+body.features-page main h3,
+body.features-page main p,
+body.features-page main li {
+    text-align: center !important;
+}
+
+/* CENTRE PARAGRAPH */
+
+body.features-page main p {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* CENTRE LIST WITH BULLET POINTS */
+
+body.features-page main ul {
+    list-style-type: disc;
+    list-style-position: inside;
+    padding: 0;
+    margin: 20px auto;
+    text-align: center;
+}
+
+body.features-page main li {
+    text-align: center;
+    margin: 10px auto;
+}
+
+/* MATCH FEATURES LIST FONT TO PARAGRAPH */
+
+body.features-page main li {
+    font-family: "Inter", Arial, sans-serif !important;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #f2f2f2;
+}
+
+/* REMOVE UNWANTED UNDERLINES */
+
+.features-page main a {
+    text-decoration: none !important;
+}
+
+.features-page main a:hover {
+    text-decoration: none !important;
+    color: #f5d000 !important;
+}
+
+/* CENTRE IMAGE */
+
+body.features-page main img {
+    display: block;
+    margin: 20px auto;
+}
+
+/* CENTRE HOW TO ORDER NUMBERED LIST */
+
+.order-page .products-section ol {
+    text-align: center !important;
+    list-style-position: inside;
+    padding: 0;
+    margin: 20px auto;
+}
+
+.order-page .products-section ol li {
+    text-align: center !important;
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 10px auto;
+}
+
+/* ORDER PAGE - PRODUCT IMAGE SIZE */
+
+.order-page .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 100%;
+    align-items: start;
+}
+
+.order-page .product-card {
+    text-align: center;
+}
+
+.order-page .product-card img {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: 160px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 700px) {
+    .order-page .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ORDER FORM */
+
+form {
+    max-width: 620px;
+    margin: 20px 0 40px;
+}
+
+label {
+    color: white;
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 16px;
+}
+
+input:not([type="submit"]),
+select,
+textarea {
+    width: 100%;
+    max-width: 480px;
+    padding: 10px;
+    border: 1px solid #b8b8b8;
+    border-radius: 3px;
+    background-color: white;
+    color: #111;
+}
+
+input[type="submit"] {
+    background-color: #ffdf00;
+    color: black;
+    border: 2px solid #ffdf00;
+    padding: 12px 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* CENTRE PLACE YOUR ORDER SECTION */
+
+.order-page main form {
+    margin: 20px auto 40px;
+    text-align: center;
+}
+
+.order-page main form label {
+    display: block;
+    text-align: center;
+}
+
+.order-page main form input,
+.order-page main form select,
+.order-page main form textarea {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.order-page main .products-section {
+    text-align: center;
+}
+
+.order-page main .products-section h2 {
+    text-align: center;
+}
+
+/* FOOTER */
+
+.site-footer,
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 25px 0;
+}
+
+.site-footer p,
+footer p {
+    margin-left: auto;
+    margin-right: auto;
+    font-family: "Orbitron", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.social-image {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    body {
+        margin: 12px;
+    }
+
+    .product-grid,
+    .order-products {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav a {
+        padding: 9px 13px;
+        font-size: 13px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
+
+/* OUR CORE FEATURES BULLET POINTS */
+
+.features {
+    text-align: center;
+    margin: 40px auto;
+}
+
+.features h2 {
+    text-align: center;
+    color: #ffeb00;
+}
+
+.features ul {
+    list-style-position: inside;
+    padding: 0;
+    text-align: center;
+}
+
+.features li {
+    margin: 15px 0;
+}
+
+
